@@ -50,7 +50,7 @@ In case you don't know the proper answer, say sorry and apologies. Als ask stude
     1. StudyBuddy generated notes share option
     1. Feedback loop option (Student should have an option to give feedback about it’s output)
 
-> It's not limited with the scopes and objectives mentioned above, slowly we will grow and improve the features.
+> The features are not limited with the scopes and objectives mentioned above, slowly we will grow and improve.
 
 ## Release Plans:
 ### V1:
