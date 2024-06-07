@@ -79,3 +79,5 @@ Students should be able to upload class notes and/or photo of lecture and StudyB
     1. StudyBuddy generated notes share option
     1. Feedback loop option (Student should have an option to give feedback about it’s output)
 
+## License:
+You are not allowed to use it for commercial purposes. It is limited to learning and research only. If you want to deploy it for commercial purposes, you need to get consent from the founder of this project or make the customization open source, in which case there is no obligation.
