@@ -35,7 +35,7 @@ In case you don't know the proper answer, say sorry and apologies. Als ask stude
 
 
 ## Scopes and Objectives:
-1. Users 
+1. User 
     1. Registration
     1. Login
     1. Forgot password
@@ -54,17 +54,17 @@ In case you don't know the proper answer, say sorry and apologies. Als ask stude
 
 ## Release Plans:
 ### V1:
-Users 
-Registration
-Login
-Course curriculum
-Create course category
-Upload course materials (Presentation Slides)
-Course wise StudyBuddy (Students should able to interact with StudyBuddy based on uploaded materials)
-Students should be able to upload class notes and/or photo of lecture and StudyBuddy should answer and summarize
+1. User 
+    1. Registration
+    1. Login
+1. Course curriculum
+    1. Create course category
+    1. Upload course materials (Presentation Slides)
+    1. Course wise StudyBuddy (Students should able to interact with StudyBuddy based on uploaded materials)
+    1. Students should be able to upload class notes and/or photo of lecture and StudyBuddy should answer and summarize
 
 ### V2:
-1. Users 
+1. User 
     1. Forgot password
     1. Password change
 1. Course curriculum
@@ -73,7 +73,7 @@ Students should be able to upload class notes and/or photo of lecture and StudyB
     1. StudyBuddy generated notes download as pdf option
 
 ### V3:
-1. Users 
+1. User 
     1. Profile update
 1. Course curriculum
     1. Upload course materials (Class Notes, Video Recordings)
